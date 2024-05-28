@@ -1,6 +1,10 @@
 {
     "pack": {
         "pack_format": 25,
-        "description": "Disable netherite armor and tools"
+        "description": "Disable crafting netherite armor and tools",
+        "supported_formats": {
+            "min_inclusive": 11,
+            "max_inclusive": 45
+        }
     }
 }
